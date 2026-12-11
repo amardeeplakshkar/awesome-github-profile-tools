@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-21-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-22-orange.svg)]()
 
 > Tools to make a great GitHub profile. Curated, simple, and free to use - one line per entry.
 
@@ -29,6 +29,7 @@ Developers love showing off their profile - and every tool they add links back t
 | [GitHub Readme StackOverflow](https://github.com/omidnikrah/github-readme-stackoverflow) | StackOverflow status on your README |
 | [GitHub Readme YouTube Stats](https://github.com/DenverCoder1/github-readme-youtube-stats) | YouTube subscriber and view badges |
 | [Git Wrapped](https://git-wrapped.com/github-wrapped-2026) | Turn your GitHub year into a shareable story and card with a README embed |
+| [GitHub Cool Readme](https://github.com/pedrocatalao/github-cool-readme) | Animated SVG stats cards via GitHub Action, counts private work |
 
 ## Badges and Widgets
 | Tool | What it does |
