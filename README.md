@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-22-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-23-orange.svg)]()
 
 > Tools to make a great GitHub profile. Curated, simple, and free to use - one line per entry.
 
@@ -54,6 +54,7 @@ Developers love showing off their profile - and every tool they add links back t
 | --- | --- |
 | [GPRM](https://gprm.itsvg.in/) | Point-and-click profile README generator |
 | [GitHub Profile README Generator](https://github.com/rahuldkjain/github-profile-readme-generator) | Step-by-step profile README wizard |
+| [GitSkins](https://www.gitskins.com/readme-builder?template=aquarium) | Profile README generator that fills free templates with your real GitHub stats, repos and contribution calendar |
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the tool must work on a GitHub profile README and be free to use. One entry per tool.
