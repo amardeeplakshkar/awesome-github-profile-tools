@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-26-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-27-orange.svg)]()
 
 > Tools to make a great GitHub profile. Curated, simple, and free to use - one line per entry.
 
@@ -31,7 +31,8 @@ Developers love showing off their profile - and every tool they add links back t
 | [Git Wrapped](https://git-wrapped.com/github-wrapped-2026) | Turn your GitHub year into a shareable story and card with a README embed |
 | [GitHub Cool Readme](https://github.com/pedrocatalao/github-cool-readme) | Animated SVG stats cards via GitHub Action, counts private work |
 | [Gitscout](https://github.com/omergulcicek/gitscout) | Rated developer player card with six stats and a live README card |
-| [Stard](https://stard.armanckeser.com/compose) | Free open-source profile README cards from your starred repos - top four, reviews, Lists and a Wrapped card, no sign-in |
+| [Stard](https://stard.armanckeser.com/compose) | Free open-source profile README cards from your starred repos - top four, reviews, lists and a Wrapped card, no sign-in |
+| [GitCard Studio](https://gitcard-studio.creativecode.com.co/) | Free hosted studio for 14 live profile cards - stats, languages, streak, rank, trophies and commit heatmap, no sign-in for public repos |
 
 ## Badges and Widgets
 | Tool | What it does |
