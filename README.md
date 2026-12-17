@@ -2,7 +2,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls)
 [![License: CC0](https://img.shields.io/badge/license-CC0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-[![Entries](https://img.shields.io/badge/entries-29-orange.svg)]()
+[![Entries](https://img.shields.io/badge/entries-31-orange.svg)]()
 
 > Tools to make a great GitHub profile. Curated, simple, and free to use - one line per entry.
 
@@ -34,6 +34,7 @@ Developers love showing off their profile - and every tool they add links back t
 | [Stard](https://stard.armanckeser.com/compose) | Free open-source profile README cards from your starred repos - top four, reviews, lists and a Wrapped card, no sign-in |
 | [GitCard Studio](https://gitcard-studio.creativecode.com.co/) | Free hosted studio for 14 live profile cards - stats, languages, streak, rank, trophies and commit heatmap, no sign-in for public repos |
 | [GitHub Unwrapped](https://github.com/nikhils4/github-unwrapped) | Free MIT year-in-review story cards for any public profile, no login, with a README badge |
+| [WeebProfile](https://weebprofile-dashboard.pages.dev) | Free profile cards showing code, anime, music and game stats, 20 SVGs on the free plan, no card |
 
 ## Badges and Widgets
 | Tool | What it does |
@@ -61,6 +62,7 @@ Developers love showing off their profile - and every tool they add links back t
 | [GitSkins](https://www.gitskins.com/readme-builder?template=aquarium) | Profile README generator that fills free templates with your real GitHub stats, repos and contribution calendar |
 | [OpenReadme](https://github.com/Open-Dev-Society/openreadme) | Free AGPL profile README generator with bento-style banners that refresh daily with your GitHub stats |
 | [README Templates](https://github.com/Dr-At0mic/README-Templates) | Free GPL desktop app with 14 animated profile README templates, live preview and one-click publish |
+| [ProfileMe.dev](https://profileme.dev) | Free open-source profile README builder with skills, socials and stats, no account |
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the tool must work on a GitHub profile README and be free to use. One entry per tool.
