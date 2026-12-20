@@ -1,6 +1,6 @@
 # Awesome GitHub Profile Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-34-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-36-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools)
 
 A curated list of 34 GitHub profile tools to make a great GitHub profile - stats cards, badges, streaks, typing SVGs and README generators, all free to use. Every entry is verified before listing.
 
@@ -10,7 +10,7 @@ A great GitHub profile README is the first thing other developers see, and the r
 
 ## Contents
 
-- [Stats and Cards](#stats-and-cards) - 17 stats cards and profile cards
+- [Stats and Cards](#stats-and-cards) - 19 stats cards and profile cards
 - [Badges and Widgets](#badges-and-widgets) - 7 badges and widgets
 - [Make It Move](#make-it-move) - 3 animated profile effects
 - [Generators](#generators) - 7 profile README generators
@@ -38,6 +38,8 @@ A great GitHub profile README is the first thing other developers see, and the r
 | [WeebProfile](https://weebprofile-dashboard.pages.dev) | Free profile cards showing code, anime, music and game stats, 20 SVGs on the free plan, no card |
 | [GitWow](https://gitwow.org/github-readme-stats-generator) | Free stats and top-languages cards drawn in your browser, download as SVG, no sign-in |
 | [GitHub Stats](https://anya-github-stats.vercel.app/) | Animated GitHub README cards as one URL, pick a card and theme and copy the snippet, free |
+| [gh-stats](https://gh-stats.com) | Free one-line SVG profile card with score, contribution timeline, streaks and languages, five themes, no sign-up |
+| [glancecard](https://github.com/gfazioli/glancecard) | Free MIT daily SVG profile and repo cards rendered by GitHub Actions in your own repo, nine looks, no server |
 
 ## Badges and Widgets
 | Tool | What it does |
