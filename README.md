@@ -1,19 +1,19 @@
 # Awesome GitHub Profile Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-36-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-38-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools)
 
-A curated list of 36 GitHub profile tools to make a great GitHub profile - stats cards, badges, streaks, typing SVGs and README generators, all free to use. Every entry is verified before listing.
+A curated list of 38 GitHub profile tools to make a great GitHub profile - stats cards, badges, streaks, typing SVGs and README generators, all free to use. Every entry is verified before listing.
 
 ## Why This List
 
-A great GitHub profile README is the first thing other developers see, and the right tools make it easy: stats cards, trophy cases, streak counters, animated typing and one-click generators. This list keeps it simple: 36 GitHub profile tools, grouped by job, one line each. Every tool here works on a GitHub profile README and is free to use.
+A great GitHub profile README is the first thing other developers see, and the right tools make it easy: stats cards, trophy cases, streak counters, animated typing and one-click generators. This list keeps it simple: 38 GitHub profile tools, grouped by job, one line each. Every tool here works on a GitHub profile README and is free to use.
 
 ## Contents
 
-- [Stats and Cards](#stats-and-cards) - 19 stats cards and profile cards
+- [Stats and Cards](#stats-and-cards) - 20 stats cards and profile cards
 - [Badges and Widgets](#badges-and-widgets) - 7 badges and widgets
 - [Make It Move](#make-it-move) - 3 animated profile effects
-- [Generators](#generators) - 7 profile README generators
+- [Generators](#generators) - 8 profile README generators
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [License](#license)
@@ -40,6 +40,7 @@ A great GitHub profile README is the first thing other developers see, and the r
 | [GitHub Stats](https://anya-github-stats.vercel.app/) | Animated GitHub README cards as one URL, pick a card and theme and copy the snippet, free |
 | [gh-stats](https://gh-stats.com) | Free one-line SVG profile card with score, contribution timeline, streaks and languages, five themes, no sign-up |
 | [glancecard](https://github.com/gfazioli/glancecard) | Free MIT daily SVG profile and repo cards rendered by GitHub Actions in your own repo, nine looks, no server |
+| [GitArena](https://gitarena.dev/) | Free stats badges for your profile README with commits, streak and arena rank, plus a commit streak leaderboard, no login for badges |
 
 ## Badges and Widgets
 | Tool | What it does |
@@ -69,6 +70,7 @@ A great GitHub profile README is the first thing other developers see, and the r
 | [README Templates](https://github.com/Dr-At0mic/README-Templates) | Free GPL desktop app with 14 animated profile README templates, live preview and one-click publish |
 | [ProfileMe.dev](https://profileme.dev) | Free open-source profile README builder with skills, socials and stats, no account |
 | [README-Glassfolio](https://readme-glassfolio.in/) | Free profile README generator with stats, heatmap and a 3D contribution universe, no badge APIs, MIT open source |
+| [MakeReadme](https://makereadme.prabathoff.workers.dev/) | Free profile README generator with live stats, streaks and pinned repos, no account, download the finished README.md |
 
 ## Related Lists
 
