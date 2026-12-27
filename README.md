@@ -76,16 +76,16 @@ A great GitHub profile README is the first thing other developers see, and the r
 
 ## Related Lists
 
-- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 65 free developer tools
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 51 free AI tools
-- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 104 free online tools with no sign-up
-- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 40 browser extensions
-- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 38 free design resources
-- [Awesome Weekend Project Ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 31 weekend project ideas
-- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 43 open-source alternatives
-- [Awesome Free Hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 33 free hosting services
-- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 47 AI coding agents
-- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - 36 Cursor coding plugins
+- [Awesome Free Dev Tools](https://github.com/amardeeplakshkar/awesome-free-dev-tools) - 90 free developer tools
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 62 free AI tools
+- [Awesome No-Signup Tools](https://github.com/amardeeplakshkar/awesome-no-signup-tools) - 166 free online tools with no sign-up
+- [Awesome Browser Extensions](https://github.com/amardeeplakshkar/awesome-browser-extensions) - 55 browser extensions
+- [Awesome Free Design Resources](https://github.com/amardeeplakshkar/awesome-free-design-resources) - 44 free design resources
+- [Awesome Weekend Project Ideas](https://github.com/amardeeplakshkar/awesome-weekend-project-ideas) - 43 weekend project ideas
+- [Awesome Open-Source Alternatives](https://github.com/amardeeplakshkar/awesome-open-source-alternatives) - 53 open-source alternatives
+- [Awesome Free Hosting](https://github.com/amardeeplakshkar/awesome-free-hosting) - 38 free hosting services
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 52 AI coding agents
+- [Awesome Cursor Coding Plugins](https://github.com/amardeeplakshkar/awesome-cursor-coding-plugins) - 39 Cursor coding plugins
 
 ## Contributing
 See CONTRIBUTING.md. The short version: fork this repo, add your entry as one line in the right table, open a pull request. Rules: the tool must work on a GitHub profile README and be free to use. One entry per tool.
