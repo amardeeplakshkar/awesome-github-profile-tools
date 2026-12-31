@@ -1,16 +1,16 @@
 # Awesome GitHub Profile Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-46-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-47-blue.svg)](https://github.com/amardeeplakshkar/awesome-github-profile-tools)
 
-A curated list of 46 GitHub profile tools to make a great GitHub profile - stats cards, badges, streaks, typing SVGs and README generators, all free to use. Every entry is verified before listing.
+A curated list of 47 GitHub profile tools to make a great GitHub profile - stats cards, badges, streaks, typing SVGs and README generators, all free to use. Every entry is verified before listing.
 
 ## Why This List
 
-A great GitHub profile README is the first thing other developers see, and the right tools make it easy: stats cards, trophy cases, streak counters, animated typing and one-click generators. This list keeps it simple: 46 GitHub profile tools, grouped by job, one line each. Every tool here works on a GitHub profile README and is free to use.
+A great GitHub profile README is the first thing other developers see, and the right tools make it easy: stats cards, trophy cases, streak counters, animated typing and one-click generators. This list keeps it simple: 47 GitHub profile tools, grouped by job, one line each. Every tool here works on a GitHub profile README and is free to use.
 
 ## Contents
 
-- [Stats and Cards](#stats-and-cards) - 26 stats cards and profile cards
+- [Stats and Cards](#stats-and-cards) - 27 stats cards and profile cards
 - [Badges and Widgets](#badges-and-widgets) - 8 badges and widgets
 - [Make It Move](#make-it-move) - 3 animated profile effects
 - [Generators](#generators) - 9 profile README generators
@@ -47,6 +47,7 @@ A great GitHub profile README is the first thing other developers see, and the r
 | [GitHub Wrapped](https://github.com/aspire488/github-wrapped) | Free MIT interactive year-in-review story for any GitHub profile with quizzes, a dev doppelganger and MP4 export, no sign-in |
 | [GitHub Profile Studio](https://github.com/InfinitumForm/github-profile-studio) | Free MIT privacy-first profile dashboard with banners, contribution stats, historical charts and light and dark themes, generated in your own repo with no external hosting |
 | [Profile Deck](https://github.com/nvr0x5/profile-deck) | Free MIT one-card profile stats, coding habits, 3D contributions calendar and projects, rendered as SVG in your own repo by a GitHub Action, no personal token and no server |
+| [readme-kit](https://github.com/Sagargupta16/readme-kit-action) | Free MIT GitHub Action that renders a matching set of self-hosted animated SVG cards for your profile README from one profile.yml, with live GitHub stats. |
 
 ## Badges and Widgets
 | Tool | What it does |
